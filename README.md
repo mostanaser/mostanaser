@@ -50,6 +50,7 @@
 | **DCU Statistics Website** | Official department website — auth, dashboards, events, alumni directory & student community | React · TypeScript · Supabase |
 | **BizPilot AI** | Market research & product workflows for AI-driven e-commerce store management | AI · Data Analysis |
 | **21-Day Study System** | Syllabus-based study planner & tracking workbook for Statistics undergraduates | Excel · Google Sheets |
+| **Statistics Handbook** | Chapter-wise statistics handbook — formulas, concepts & worked examples from my B.Sc. studies ([read it here](statistics-handbook/README.md)) | Statistics · Markdown · LaTeX |
 
 ---
 
